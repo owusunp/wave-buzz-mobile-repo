@@ -1,0 +1,10 @@
+{
+  "urlRandomness": "JXubiPk",
+  "devClient": true,
+  "dev": true,
+  "minify": false,
+  "https": false,
+  "scheme": "exp+wave-buzz",
+  "hostType": "lan",
+  "lanType": "ip"
+}

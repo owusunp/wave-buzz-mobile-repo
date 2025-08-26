@@ -1,0 +1,154 @@
+{
+  "expo": {
+    "name": "WAVE. - Buzz of Campus Life",
+    "slug": "wave-buzz",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "backgroundColor": "#008d95",
+    "splash": {
+      "image": "./assets/splash_images/3.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#000000"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app needs access to the camera to take profile pictures.",
+        "NSPhotoLibraryUsageDescription": "This app needs access to the photo library to select profile pictures.",
+        "UIBackgroundModes": [
+          "fetch",
+          "remote-notification",
+          "fetch",
+          "remote-notification"
+        ],
+        "BGTaskSchedulerPermittedIdentifiers": [
+          "com.wave.preferences-check",
+          "com.wave.background-sync",
+          "com.wave.preferences-check",
+          "com.wave.background-sync"
+        ],
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "bundleIdentifier": "com.wavebuzz.app",
+      "associatedDomains": ["applinks:wave.buzz", "applinks:wavecampus.net"]
+    },
+    "android": {
+      "package": "com.wavebuzz.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#000000"
+      },
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.WAKE_LOCK",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.VIBRATE",
+        "android.permission.USE_FULL_SCREEN_INTENT",
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.WAKE_LOCK",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.VIBRATE",
+        "android.permission.USE_FULL_SCREEN_INTENT",
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        "android.permission.RECORD_AUDIO"
+      ],
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [
+            {
+              "scheme": "https",
+              "host": "wave.buzz",
+              "pathPrefix": "/event"
+            },
+            {
+              "scheme": "https",
+              "host": "wavecampus.net",
+              "pathPrefix": "/event"
+            }
+          ],
+          "category": ["BROWSABLE", "DEFAULT"]
+        },
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [
+            {
+              "scheme": "https",
+              "host": "wave.buzz",
+              "pathPrefix": "/profile"
+            },
+            {
+              "scheme": "https",
+              "host": "wavecampus.net",
+              "pathPrefix": "/profile"
+            }
+          ],
+          "category": ["BROWSABLE", "DEFAULT"]
+        }
+      ]
+    },
+    "web": {
+      "favicon": "./assets/icon.png"
+    },
+    "plugins": [
+      "expo-video",
+      "expo-font",
+      "expo-web-browser",
+      "expo-secure-store",
+      "expo-notifications",
+      "expo-background-fetch",
+      "expo-task-manager",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "The app accesses your photos to let you share them.",
+          "cameraPermission": "The app accesses your camera to let you take photos."
+        }
+      ],
+      [
+        "@sentry/react-native/expo",
+        {
+          "url": "https://sentry.io/",
+          "project": "wave-mobile",
+          "organization": "wave-buzz-inc"
+        }
+      ]
+    ],
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "c01f0154-2ff0-4c93-93ab-62d9ba0ece09"
+      },
+      "SENTRY_AUTH_TOKEN": "${SENTRY_AUTH_TOKEN}",
+      "SENTRY_ORG": "${SENTRY_ORG}",
+      "SENTRY_PROJECT": "${SENTRY_PROJECT}",
+      "SENTRY_URL": "${SENTRY_URL}"
+    },
+    "updates": {
+      "enabled": true,
+      "checkAutomatically": "ON_LOAD",
+      "fallbackToCacheTimeout": 0,
+      "url": "https://u.expo.dev/c01f0154-2ff0-4c93-93ab-62d9ba0ece09"
+    },
+    "owner": "wave-buzz",
+    "scheme": "wavebuzz",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    }
+  }
+}
